@@ -4,7 +4,7 @@ function Titulo({ titulo, className = "" }){
     return(
         <div className={`titulo ${className}`}>
             <img className="icone" src={tituloIcone}/>
-            <h4>{titulo}</h4>
+            <h4>{titulo}xx</h4>
         </div>
     );
 }
