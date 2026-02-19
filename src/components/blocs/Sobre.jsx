@@ -10,20 +10,20 @@ function Sobre(){
                 <div className="column">
                     <Titulo titulo="Sobre o Casal"/>
                     <h3>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed 
-                        do eiusmod  tempor incididunt ut labore et dolore.
+                        Tudo começou de forma simples — uma conversa 
+                        despretensiosa, um sorriso tímido e aquela sensação 
+                        de que havia algo diferente no ar.
                     </h3>
                     <p>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod  
-                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim  
-                        veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea  
-                        commodo consequat. 
+                        Entre encontros, risadas e planos compartilhados, construímos 
+                        uma parceria baseada em respeito, cumplicidade e muito amor. 
+                        Aprendemos que amar é escolher todos os dias caminhar lado a 
+                        lado, mesmo diante dos desafios. 
                     </p>
                     <p>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod  
-                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim  
-                        veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea  
-                        commodo consequat. 
+                        Hoje damos um novo passo, certos de que queremos 
+                        continuar escrevendo essa história juntos, com fé, 
+                        leveza e muitos sonhos.
                     </p>
                     <Botao label="👩‍❤️‍💋‍👨 Conheça nossa história" className="secondary" link="#historia"/>
                 </div>

@@ -11,11 +11,10 @@ function Hero(){
                 data-aos="fade-up"
                 data-aos-delay="200"
                 />
-                <h1 data-aos="fade-up" data-aos-delay="300">Lorem ipsum dolums sit amet</h1>
+                <h1 data-aos="fade-up" data-aos-delay="300">De todas as histórias que poderíamos viver, escolhemos viver a nossa — juntos.</h1>
                 <p data-aos="fade-up" data-aos-delay="400">
-                    With Wedding  WordPress Theme you will have everything you need to create 
-                    a memorable  and enchanting online presence. Start create your dream wedding site
-                    today with this amazing promotion ! Price will change in :
+                Criamos este espaço com muito carinho para compartilhar com você cada detalhe do nosso grande dia.
+                Estamos contando os dias para celebrar o amor ao lado das pessoas que fazem parte da nossa história.
                 </p>
                 <Contador/>
                 <Botao label="💐 Nos conheça melhor" className="primary" link="#sobre"/>

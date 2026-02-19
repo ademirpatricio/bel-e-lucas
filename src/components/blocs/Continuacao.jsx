@@ -13,14 +13,17 @@ function Continuacao(){
                 {/* Coluna */}
                 <div className="column">
                     <h3>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
-                        sed do eiusmod  tempor incididunt ut labore et dolore.
+                        Dois caminhos diferentes que se encontraram 
+                        no tempo certo e decidiram seguir como um só
                     </h3>
                     <p>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod  
-                        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim  
-                        veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea  
-                        commodo consequat. 
+                        Entre coincidências que pareciam destino e escolhas 
+                        feitas com o coração, descobrimos que o amor é, acima de 
+                        tudo, parceria. Construímos nossa história com base no 
+                        diálogo, no cuidado diário e na certeza de que juntos 
+                        somos mais fortes, mais leves e mais felizes — prontos 
+                        para transformar sonhos em planos e planos em uma vida 
+                        inteira compartilhada. 💛 
                     </p>
                     <Botao label="👨‍🦰👩🏽‍🦰🧑🏽👩🏻‍🦳 Nossos padrinhos" className="primary" link="#padrinhos"/>
                 </div>

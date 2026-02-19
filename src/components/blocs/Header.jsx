@@ -31,7 +31,7 @@ function Header() {
                 <a href="#padrinhos" onClick={() => setMenuAberto(!menuAberto)} >Nossos Padrinhos</a>
                 <a href="#local" onClick={() => setMenuAberto(!menuAberto)} >Local</a>
                 <a href="#" onClick={() => setMenuAberto(!menuAberto)}>Lista de Presentes</a>
-                <a href="#" onClick={() => setMenuAberto(!menuAberto)}>Confirme sua Presença</a>
+                <a href="#cta" onClick={() => setMenuAberto(!menuAberto)}>Confirme sua Presença</a>
             </nav>
             <button
                 className="menu-toggle" onClick={() => setMenuAberto(!menuAberto)}

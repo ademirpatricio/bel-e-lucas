@@ -41,7 +41,7 @@ a { transition: 0.5s; text-decoration: none; }
 img { width: 100%; height: auto; }
 
 .app { width: 100%; }
-.container { justify-content: space-between; align-items: center; }
+.container { justify-content: space-between; align-items: center; margin: 0 auto;}
 .two-columns { display: flex; flex-direction: row; gap: 10%; }
 .column { width: 45%; flex: 1; }
 
@@ -56,6 +56,8 @@ img { width: 100%; height: auto; }
 .mt-50 { margin-top: 50px; }
 
 .center { text-align: center; }
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
 
 /* ================================================================================= */
 
@@ -299,13 +301,17 @@ header nav.nav a:hover::after { width:100%; }
     background-repeat: no-repeat;
     background-position: bottom left;
     background-size: contain;
-    }
+}
 
 #historia .container { 
     width: 50%; 
     display: flex;
     flex-direction: column;
-    }
+}
+
+#historia .container h3 {
+    text-align: center;
+}
 
 @media (max-width:768px) { /* media queries ========================================= */
 
