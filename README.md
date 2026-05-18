@@ -1,16 +1,78 @@
-# React + Vite
+# 💍 Bel & Lucas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site de casamento desenvolvido para Bel & Lucas com foco em experiência visual, narrativa emocional e apresentação elegante do evento.
 
-Currently, two official plugins are available:
+O projeto foi criado para proporcionar uma experiência digital memorável para os convidados, unindo design sofisticado, identidade visual refinada e navegação intuitiva.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Objetivos do Projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Criar uma experiência digital elegante para os convidados
+- Centralizar informações importantes do casamento
+- Fortalecer a identidade visual do casal
+- Transmitir emoção, sofisticação e organização
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎯 Funcionalidades
+
+- Landing page elegante
+- Layout responsivo
+- Sessões informativas do evento
+- Navegação fluida
+- Experiência mobile-first
+- Direção visual cinematográfica
+
+---
+
+## 🎨 Direção de Arte
+
+A proposta visual do projeto foi construída com foco em:
+
+- sofisticação
+- minimalismo
+- romantismo
+- experiência premium
+- conexão emocional
+
+O design combina elementos modernos com uma estética atemporal voltada para casamentos e eventos especiais.
+
+---
+
+## 🧱 Stack
+
+- Next.js
+- React
+- Tailwind CSS
+- TypeScript
+
+---
+
+## 📱 Responsividade
+
+O site foi desenvolvido para funcionar perfeitamente em:
+
+- smartphones
+- tablets
+- desktops
+
+---
+
+## 🌎 Projeto Online
+
+https://www.belelucas.com.br
+
+---
+
+## 🤝 Desenvolvido por
+
+Malabares Wedding  
+https://malabares.com.br
+
+---
+
+## 📬 Contato
+
+WhatsApp:  
+https://wa.me/5581997278234
